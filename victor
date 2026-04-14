@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int first_number, second_number, sum;
+
+    // Prompt user for input
+    cout << "Enter two integers: ";
+    
+    // Store user input in variables
+    cin >> first_number >> second_number;
+
+    // Use the + operator to calculate the sum
+    sum = first_number + second_number;
+
+    // Display the result
+    cout << first_number << " + " << second_number << " = " << sum;
+
+    return 0;
+}
